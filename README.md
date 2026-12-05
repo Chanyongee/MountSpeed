@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" align="right" alt="Mount Speed">
+
 # Mount Speed
 
 월드 오브 워크래프트(정식 서버) 애드온. **용 조련술(스카이라이딩)로 활공 중일 때** 화면 정중앙에 속도를 가로 막대와 숫자로 표시합니다.
@@ -79,6 +81,22 @@ attempt to perform numeric conversion on a secret number value
 ## 요구 사항
 
 - 월드 오브 워크래프트 정식 서버 (Interface 120105 / 12.0.5)
+
+## 릴리스 방법
+
+`v` 로 시작하는 태그를 푸시하면 GitHub Actions 가 패키지를 만들어 릴리스까지 올립니다.
+
+```bash
+# 1. MountSpeed.toc 의 '## Version' 을 먼저 올린다 (태그와 다르면 워크플로가 실패한다)
+git commit -am "1.5.2"
+git push
+
+# 2. 태그를 푸시하면 나머지는 자동
+git tag v1.5.2
+git push origin v1.5.2
+```
+
+릴리스 노트를 직접 쓰려면 `.github/release-notes/v1.5.2.md` 를 만들어 두면 그 내용이 쓰이고, 없으면 커밋 목록으로 자동 생성됩니다. 모든 푸시와 PR에서는 Lua 5.1 문법 검사(`luac -p`)가 돌아갑니다.
 
 ## 라이선스
 

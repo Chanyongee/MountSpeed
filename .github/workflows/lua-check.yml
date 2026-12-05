@@ -1,0 +1,23 @@
+name: Lua check
+
+# WoW 는 Lua 5.1 이다. 문법 오류를 커밋 단계에서 잡는다.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  luac:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Lua 5.1 설치
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq lua5.1
+
+      - name: 문법 검사 (luac -p)
+        run: find . -name '*.lua' -print0 | xargs -0 -t -n1 luac5.1 -p
