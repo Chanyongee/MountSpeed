@@ -1,0 +1,12 @@
+## Interface: 120105
+## Title: Mount Speed
+## Notes: 용 조련술로 비행 중일 때 화면 정가운데에서 속도를 막대로 표시합니다.
+## Notes-koKR: 용 조련술로 비행 중일 때 화면 정가운데에서 속도를 막대로 표시합니다.
+## Author: cykim
+## Version: 1.5.1
+## SavedVariables: MountSpeedDB
+## Category: Other
+## Category-koKR: 기타
+
+MountSpeed.lua
+MountSpeed_Options.lua
