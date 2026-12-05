@@ -80,7 +80,7 @@ attempt to perform numeric conversion on a secret number value
 
 ## 요구 사항
 
-- 월드 오브 워크래프트 정식 서버 (Interface 120105 / 12.0.5)
+- 월드 오브 워크래프트 정식 서버 (Interface 120105 / 패치 12.1.5)
 
 ## 릴리스 방법
 
